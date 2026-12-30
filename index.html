@@ -35,7 +35,7 @@
 <body>
 <main>
   <h1>Juego Chochi 24</h1>
-  <p class="sub">Antes de entrar, cinco preguntas. Solo vos sabés las respuestas.</p>
+  <p class="sub">Este es el juego del cumpleaños 24 de Chochi, si querés jugarlo tenés que contestar bien estas preguntas.</p>
   <div id="quiz">
     <div class="n" id="n"></div>
     <p class="q" id="q"></p>
@@ -54,7 +54,7 @@
 <script>
 (function () {            // todo adentro de una función: el juego usa sus propios nombres y no deben chocar con estos
 'use strict';
-const CFG = {"salt": "76yg+ay2viqLKv0s8/l7Ig==", "itq": 150000, "itk": 400000, "qs": [{"q": "Cuando algo está bueno no se dice \"Bueno\", se dice...", "h": "", "s": "nKWfGlDNGQ0=", "c": "v2c="}, {"q": "¿Cuál es la fecha más importante de la humanidad?", "h": "Es un tatuaje. Ponela en formato dd/mm/aaaa", "s": "ElmKSfLNgf0=", "c": "mGo="}, {"q": "Uní la primera sílaba del nombre de mi perro con la del tuyo", "h": "", "s": "kYHGb0fvYIg=", "c": "tKA="}, {"q": "¿Cómo se llama el grupo de WhatsApp con tu familia?", "h": "", "s": "IS9o5fOoukw=", "c": "Pz4="}, {"q": "Nombre de la persona más enana mayor de edad que conozcas", "h": "", "s": "Uge6MxYBKMQ=", "c": "jAE="}], "parts": [{"f": "p00.bin", "l": 5242908}, {"f": "p01.bin", "l": 5242908}, {"f": "p02.bin", "l": 5242908}, {"f": "p03.bin", "l": 3127172}], "total": 18855896};
+const CFG = {"salt": "0QtiI9jx3qqSjdnaupvuIg==", "itq": 150000, "itk": 400000, "qs": [{"q": "Cuando algo está bueno no se dice \"Bueno\", se dice...", "h": "", "s": "AA6hFhXnPmY=", "c": "AgU="}, {"q": "¿Cuál es la fecha más importante de la humanidad?", "h": "Es un tatuaje. Ponela en formato dd/mm/aaaa", "s": "ER9si3kkYrM=", "c": "JkM="}, {"q": "Uní la primera sílaba del nombre de mi perro con la del tuyo", "h": "", "s": "D1QJRQ95wR4=", "c": "GXE="}, {"q": "¿Cómo se llama el grupo de WhatsApp con tu familia?", "h": "", "s": "qEJtmA8PbpE=", "c": "BX8="}, {"q": "Nombre de la persona más enana mayor de edad que conozcas", "h": "", "s": "PajqbJxwMbo=", "c": "cZM="}], "parts": [{"f": "p00.bin", "l": 5242908}, {"f": "p01.bin", "l": 5242908}, {"f": "p02.bin", "l": 5242908}, {"f": "p03.bin", "l": 3127221}], "total": 18855945};
 const $ = function (id) { return document.getElementById(id); }, enc = new TextEncoder();
 const b64 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
 function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, ''); }
